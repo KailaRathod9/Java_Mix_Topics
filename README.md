@@ -5,6 +5,7 @@ Four pillars of OOP
      -We use private variables and public methods to control access to the data. This is encapsulation.
 
 Example: Bank account balance.
+
 Benefits:
 1. Data security: Prevents direct modification of sensitive fields.
 2. Data validation: Validates data before updating it.
@@ -19,6 +20,7 @@ Real-time example: In a banking application, customers cannot directly modify th
    -Manager inherits Employee properties and methods using extends. The super() keyword invokes the parent constructor.
     
 Example: Manager extends Employee
+
 Benefits:
 1. Code reusability: Reuse common functionality from parent classes.
 2. Less duplication: Avoid writing the same code in multiple classes.
@@ -33,6 +35,7 @@ Real-time example: In an HR application, Manager, Developer and Tester can inher
    -A parent reference can hold different child objects. At runtime, Java executes the overridden method of the actual object. This is runtime polymorphism.
 
 Example: Payment extends UPI, Credit Card and Net Banking payments.
+
 Benefits:
 1. Flexibility: One reference can work with different implementations.
 2. Loose coupling: Client code can depend on a common interface or parent type.
@@ -47,6 +50,7 @@ Real-time example: An e-commerce application supports UPI, credit card and net b
    -Hiding implementation details and exposing only essential functionality.
    -The abstract class defines what operation is available, while the child class provides the implementation.
 Example: ATM withdrawal.
+
 Benefits:
 1. Reduces complexity: Users interact with simple operations instead of complex internal logic.
 2. Implementation hiding: Internal processing details are hidden.
