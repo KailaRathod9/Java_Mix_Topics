@@ -70,3 +70,5 @@ Abstract class	                   Can contain abstract and concrete methods
 Interface	Defines a contract;      can also have default and static methods
 Encapsulation	                     Protects and controls access to data
 Abstraction	                       Hides implementation details
+
+
